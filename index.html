@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlapyBirdsWorld</title>
+    <!-- Favicon / App Icon -->
+    <link id="favicon-link" rel="icon" type="image/png" href="icon.png" />
+    <link rel="apple-touch-icon" href="icon.png" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="320" height="480"></canvas>
+        <div id="ui-layer">
+            <div id="start-screen" class="screen active">
+                <div style="display:flex;align-items:center;gap:10px;">
+                    <img id="game-icon" src="icon.png" alt="icon" style="width:52px;height:52px;border-radius:8px;object-fit:cover;display:block;">
+                    <h1>FlapyBirdsWorld</h1>
+                </div>
+                <div class="customization">
+                    <div class="select-group">
+                        <h3>Character</h3>
+                        <div class="options" id="bird-select">
+                            <button class="select-btn active" data-val="eagle">Eagle</button>
+                            <button class="select-btn" data-val="owl">Owl</button>
+                            <button class="select-btn" data-val="parrot">Parrot</button>
+                        </div>
+                    </div>
+                    <div class="select-group">
+                        <h3>World</h3>
+                        <div class="options" id="world-select">
+                            <button class="select-btn active" data-val="mountains">Mountains</button>
+                            <button class="select-btn" data-val="plains">Plains</button>
+                            <button class="select-btn" data-val="underground">Cave</button>
+                        </div>
+                    </div>
+                </div>
+                <p style="margin-top: 20px;">Press Space, Click or Tap to Start</p>
+            </div>
+            <div id="game-over-screen" class="screen">
+                <h1>Game Over</h1>
+                <div class="score-board">
+                    <p>Score: <span id="current-score">0</span></p>
+                    <p>Best: <span id="best-score">0</span></p>
+                </div>
+                <button id="restart-btn">Restart</button>
+            </div>
+            <div id="score-display">0</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
